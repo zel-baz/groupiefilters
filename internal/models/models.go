@@ -46,7 +46,7 @@ type Relation struct {
 // Data Store structure
 type DataStore struct {
 	Artists   []Artist
-	Locations LocationsIndex
-	Dates     DateIndex
-	Relation  RelationIndex
+	Locations []Locations
+	Dates     []Dates
+	Relation  []Relation
 }
